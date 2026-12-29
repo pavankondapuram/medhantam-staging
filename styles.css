@@ -45,13 +45,13 @@ a { color: inherit; text-decoration: none; }
 
 /* Sidebar */
 .sidebar {
-  width: 220px;
+  width: 252px;
   flex-shrink: 0;
   background: var(--surface);
   border-right: 1px solid var(--border);
   display: flex;
   flex-direction: column;
-  padding: 1rem 0.85rem;
+  padding: 1.25rem 1rem;
   position: sticky;
   top: 0;
   height: 100vh;
@@ -100,7 +100,7 @@ a { color: inherit; text-decoration: none; }
 .topbar {
   position: sticky; top: 0; z-index: 20;
   display: flex; align-items: center; justify-content: space-between; gap: 1rem;
-  padding: 0.65rem 1.35rem;
+  padding: 0.85rem 1.75rem;
   background: var(--surface);
   border-bottom: 1px solid var(--border);
 }
@@ -117,14 +117,14 @@ a { color: inherit; text-decoration: none; }
 }
 .pulse-dot { width: 7px; height: 7px; border-radius: 999px; background: currentColor; }
 
-.main-content { padding: 1.15rem 1.35rem; max-width: 1120px; width: 100%; margin: 0 auto; display: grid; gap: 1rem; }
+.main-content { padding: 1.75rem; max-width: 1200px; width: 100%; margin: 0 auto; display: grid; gap: 1.5rem; }
 
 /* Bento Cards */
 .bento-card {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 1rem 1.1rem;
+  border-radius: 16px;
+  padding: 1.35rem;
   box-shadow: var(--shadow);
 }
 .eyebrow { font-family: "JetBrains Mono", monospace; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); display: block; margin-bottom: 0.5rem; }
@@ -133,14 +133,14 @@ a { color: inherit; text-decoration: none; }
 .kpi-card { display: flex; flex-direction: column; gap: 0.35rem; }
 .kpi-top { display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; color: var(--ink-subtle); }
 .kpi-delta { font-family: "JetBrains Mono", monospace; font-size: 0.72rem; color: var(--green); background: var(--green-soft); padding: 0.12rem 0.45rem; border-radius: 999px; }
-.kpi-value { font-family: "Space Grotesk", sans-serif; font-size: 1.45rem; font-weight: 700; }
+.kpi-value { font-family: "Space Grotesk", sans-serif; font-size: 1.75rem; font-weight: 700; }
 .kpi-sub { font-size: 0.78rem; color: var(--ink-muted); }
 .spark { width: 100%; height: 28px; color: var(--accent); margin-top: 0.25rem; }
 
-.bento-row-2 { display: grid; grid-template-columns: 1.25fr 1fr; gap: 1rem; }
-.hero-bento h1 { font-size: clamp(1.4rem, 2.2vw, 1.85rem); line-height: 1.15; margin-bottom: 0.55rem; }
+.bento-row-2 { display: grid; grid-template-columns: 1.25fr 1fr; gap: 1.25rem; }
+.hero-bento h1 { font-size: clamp(1.6rem, 2.6vw, 2.2rem); line-height: 1.15; margin-bottom: 0.75rem; }
 .accent-text { color: var(--accent); }
-.lead { color: var(--ink-muted); font-size: 0.9rem; margin: 0 0 0.85rem; }
+.lead { color: var(--ink-muted); font-size: 0.96rem; margin: 0 0 1.15rem; }
 .stack-row { display: flex; flex-wrap: wrap; gap: 0.45rem; }
 .stack-pill { font-size: 0.75rem; padding: 0.25rem 0.65rem; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--border); color: var(--ink-muted); }
 

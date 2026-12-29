@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medhantam AI Studio — Command Overview</title>
+  <meta name="description" content="Medhantam AI Studio eliminates redundant work in talent-scarce domains. Operated by Chrysanthemum Ventures LLP." />
+  <link rel="icon" type="image/png" href="logo/medhantam-logo-black-s.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Left Command Sidebar (AVAVA-inspired) -->
+    <aside class="sidebar" id="sidebar" aria-label="Primary Navigation">
+      <div class="sidebar-head">
+        <a href="#overview" class="brand">
+          <img src="logo/medhantam-logo-black-s.png" alt="Medhantam AI Studio" class="brand-logo" id="brandLogo" />
+          <div class="brand-text">
+            <span class="brand-name">Medhantam</span>
+            <span class="brand-sub">AI STUDIO</span>
+          </div>
+        </a>
+        <button class="sidebar-close" id="sidebarClose" aria-label="Close menu">✕</button>
+      </div>
+
+      <nav class="side-nav">
+        <span class="nav-group-label">Studio</span>
+        <a href="#overview" class="side-link is-active">Overview</a>
+        <a href="#products" class="side-link">Products <span class="nav-badge">03</span></a>
+        <a href="#pilot" class="side-link">Pilot Impact</a>
+        <a href="#services" class="side-link">B2B Services</a>
+        <a href="#leadership" class="side-link">Leadership</a>
+        <a href="#contact" class="side-link">Contact</a>
+
+        <span class="nav-group-label">Trust &amp; Legal</span>
+        <a href="security.html" class="side-link">Security &amp; Governance</a>
+        <a href="privacy.html" class="side-link">Privacy Policy</a>
+        <a href="terms.html" class="side-link">Terms of Service</a>
+      </nav>
+
+      <div class="sidebar-foot">
+        <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle light or dark theme">
+          <span id="themeIcon">◐</span> <span id="themeLabel">Dark Mode</span>
+        </button>
+        <div class="entity-mini">
+          <strong>Chrysanthemum Ventures LLP</strong>
+          <span>Bangalore, India</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Command Workspace -->
+    <div class="workspace">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+          <div class="crumb">
+            <span class="crumb-dot" aria-hidden="true"></span>
+            <span>AI Overview</span>
+            <span class="crumb-sep">/</span>
+            <span class="crumb-muted">staging.medhantam.shop</span>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <span class="status-pill"><span class="pulse-dot" aria-hidden="true"></span> 3 Pilot Clients Active</span>
+          <a href="#contact" class="btn btn-primary btn-sm">Get in Touch</a>
+        </div>
+      </header>
+
+      <main class="main-content" id="overview">
+        <!-- Stat-Spark KPI Row -->
+        <section class="kpi-grid" aria-label="Studio Metrics">
+          <article class="bento-card kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-label">Invoices Reconciled</span>
+              <span class="kpi-delta">+20K</span>
+            </div>
+            <div class="kpi-value">20,000+</div>
+            <svg class="spark" viewBox="0 0 120 28" aria-hidden="true">
+              <polyline fill="none" stroke="currentColor" stroke-width="2" points="2,24 22,20 42,22 62,14 82,10 102,6 118,2" />
+            </svg>
+          </article>
+          <article class="bento-card kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-label">Shipped Products</span>
+              <span class="kpi-delta">Live</span>
+            </div>
+            <div class="kpi-value">03</div>
+            <span class="kpi-sub">GST · Co-Invest · Figma</span>
+          </article>
+          <article class="bento-card kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-label">Active Pilot Clients</span>
+              <span class="kpi-delta">GSTR-1/2B</span>
+            </div>
+            <div class="kpi-value">03</div>
+            <span class="kpi-sub">Critical filing deadlines</span>
+          </article>
+          <article class="bento-card kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-label">Data Governance</span>
+              <span class="kpi-delta">Zero-Train</span>
+            </div>
+            <div class="kpi-value">100%</div>
+            <span class="kpi-sub">Tenant-isolated &amp; TLS</span>
+          </article>
+        </section>
+
+        <!-- Hero + Pilot Bento Row -->
+        <section class="bento-row-2">
+          <article class="bento-card hero-bento">
+            <span class="eyebrow">AI Studio · Talent-Scarce Domains</span>
+            <h1>Eliminating redundant work where talent is <span class="accent-text">hardest to find.</span></h1>
+            <p class="lead">
+              Medhantam AI Studio designs and ships focused AI systems for specialized workflows—turning hours of manual reconciliation, coordination, and instrumentation into reliable, operator-grade software.
+            </p>
+            <div class="stack-row">
+              <span class="stack-pill">OpenAI API</span>
+              <span class="stack-pill">Gemini / LLM</span>
+              <span class="stack-pill">Cloudflare</span>
+              <span class="stack-pill">Next.js</span>
+              <span class="stack-pill">Supabase</span>
+              <span class="stack-pill">WebAuthn</span>
+              <span class="stack-pill">Figma API</span>
+            </div>
+          </article>
+
+          <article class="bento-card pilot-bento" id="pilot">
+            <span class="eyebrow">Pilot Case Study</span>
+            <h2>20,000+ invoices processed across 3 pilot clients</h2>
+            <p>
+              During tight GSTR-1 and GSTR-2B filing windows—where accountants and CA teams struggle to reconcile thousands of invoices in a few days—our automated matching pipeline saved critical operator hours and eliminated manual spreadsheet bottlenecks.
+            </p>
+            <div class="pilot-tags">
+              <span class="mini-tag">4-Stage Matching</span>
+              <span class="mini-tag">Sec 16(2)(aa) Shield</span>
+              <span class="mini-tag">Magic-Link Portal</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- Products Section -->
+        <section class="section-block" id="products">
+          <div class="section-head">
+            <span class="eyebrow">02 / Featured Products</span>
+            <h2>Three systems shipped from the studio</h2>
+          </div>
+          <div class="products-grid">
+            <article class="bento-card product-bento">
+              <div class="prod-head">
+                <span class="prod-cat">Statutory Compliance</span>
+                <span class="prod-status live">Live · clickncomply.shop</span>
+              </div>
+              <h3>GST Flow Enterprise</h3>
+              <p>Multi-client GST compliance automation for CAs, finance teams, and MSMEs—4-stage GSTR-2B matching, 9-stage CA cockpit, Vendor Compliance Score, and PWA + WebAuthn.</p>
+              <a href="https://clickncomply.shop" target="_blank" rel="noopener noreferrer" class="prod-link">Visit clickncomply.shop ↗</a>
+            </article>
+
+            <article class="bento-card product-bento">
+              <div class="prod-head">
+                <span class="prod-cat">Co-Investment Network</span>
+                <span class="prod-status">Zero-Custody</span>
+              </div>
+              <h3>Grow Together Co</h3>
+              <p>Discovery and deal-room portal for high-ticket opportunities (BLR real estate ≥ ₹5 Cr, startups, franchises) with masked investor handles and neutral CA/CS/Legal advisors.</p>
+            </article>
+
+            <article class="bento-card product-bento">
+              <div class="prod-head">
+                <span class="prod-cat">Figma Plugin</span>
+                <span class="prod-status">Dual-Engine AI</span>
+              </div>
+              <h3>AI Powered Design Impact Planner</h3>
+              <p>Scans Figma component trees (24+ patterns), generates semantic <code>snake_case</code> event specs via heuristic + LLM engines, maps to PRD criteria, and exports to Jira/Notion.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Services & Leadership -->
+        <section class="bento-row-2" id="services">
+          <article class="bento-card">
+            <span class="eyebrow">03 / B2B Services</span>
+            <h2>Custom AI Implementation</h2>
+            <ul class="clean-list">
+              <li><strong>Workflow Discovery:</strong> Audit repetitive statutory or operational bottlenecks.</li>
+              <li><strong>OpenAI &amp; Multi-Model APIs:</strong> Production integrations with deterministic guardrails.</li>
+              <li><strong>Enterprise Governance:</strong> Tenant isolation, TLS encryption, zero-training APIs.</li>
+              <li><strong>Rapid Pilot Delivery:</strong> Operator-ready deployment in weeks, not quarters.</li>
+            </ul>
+          </article>
+
+          <article class="bento-card" id="leadership">
+            <span class="eyebrow">04 / Leadership</span>
+            <h2>Pavan Kondapuram</h2>
+            <p class="role-line">Founder &amp; CEO · Medhantam AI Studio (Chrysanthemum Ventures LLP)</p>
+            <p>
+              Product-first builder focused on eliminating repetitive, high-friction operational work in compliance, private-market coordination, and design-to-engineering handoffs.
+            </p>
+            <a href="mailto:founders@medhantam.shop" class="prod-link">founders@medhantam.shop ↗</a>
+          </article>
+        </section>
+
+        <!-- Contact -->
+        <section class="bento-card contact-bento" id="contact">
+          <div>
+            <span class="eyebrow">05 / Contact</span>
+            <h2>Have a talent-scarce bottleneck worth automating?</h2>
+            <p>Medhantam AI Studio · Chrysanthemum Ventures LLP · F-03, Mosaic, Goodearth Malahar, Kambipura, Kengeri, Bangalore 560074, India</p>
+          </div>
+          <div class="contact-actions">
+            <a href="mailto:hello@medhantam.shop" class="btn btn-primary">Email hello@medhantam.shop</a>
+            <button type="button" class="btn btn-secondary" id="copyEmailBtn">Copy Email</button>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
